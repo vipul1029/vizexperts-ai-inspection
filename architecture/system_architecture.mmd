@@ -1,0 +1,85 @@
+%% VizExperts - CAD vs Real Inspection architecture (editable source of system_architecture.png)
+%% GREEN / SOLID  = implemented in Problem Statement 1
+%% ORANGE / DASHED = proposed extension for Problem Statement 2 (not implemented)
+flowchart TB
+    classDef impl fill:#e6f4ea,stroke:#2e9e4f,stroke-width:2px,color:#123
+    classDef ext fill:#fff4e0,stroke:#e8920c,stroke-width:2px,stroke-dasharray:6 4,color:#321
+
+    subgraph S1["1 · CAD & CAMERA INPUT"]
+        direction LR
+        A1["CAD render + segmentation mask + JSON stencil map"]:::impl
+        A2["Real camera photograph"]:::impl
+        A3["CAD model (STEP) + PMI: nominal dimensions, tolerances, datums"]:::ext
+        A4["Camera intrinsics K, distortion, camera-to-fixture pose"]:::ext
+    end
+    subgraph S2["2 · IMAGE PREPROCESSING"]
+        direction LR
+        B1["Input validation & quality gates"]:::impl
+        B2["Luminance normalisation (CLAHE, denoise)"]:::impl
+        B3["Gradient / edge maps"]:::impl
+        B4["Resolution handling, mask-CAD consistency"]:::impl
+    end
+    subgraph S3["3 · CAMERA CALIBRATION & LENS CORRECTION"]
+        direction LR
+        C1["Intrinsic calibration (Zhang, ChArUco)"]:::ext
+        C2["Lens undistortion (radial + tangential)"]:::ext
+        C3["Perspective correction: metric plane rectification"]:::ext
+        C4["Scale verification with gauge artefact"]:::ext
+    end
+    subgraph S4["4 · CAD-TO-CAMERA REGISTRATION"]
+        direction LR
+        D1["Candidates: scale prior, SIFT/ORB + RANSAC, ECC"]:::impl
+        D2["Edge-alignment refinement (oriented edge support)"]:::impl
+        D3["Validation vs displaced baseline; reject if unreliable"]:::impl
+        D4["6-DoF pose (PnP) + render-and-compare"]:::ext
+    end
+    subgraph S5["5 · COMPONENT EXTRACTION"]
+        direction LR
+        E1["Mask decoding + JSON map (all entries audited)"]:::impl
+        E2["Visibility & depth order (hidden / unused / limited)"]:::impl
+        E3["Projection of CAD regions into the photo"]:::impl
+        E4["CAD geometry extraction (features, nominal mm)"]:::ext
+    end
+    subgraph S6["6 · COMPONENT PRESENCE INSPECTION"]
+        direction LR
+        F1["Owned-outline edge support + local pose search"]:::impl
+        F2["Concentric hole test"]:::impl
+        F3["Contrast / NCC (secondary)"]:::impl
+        F4["Sibling consistency (supporting only)"]:::impl
+    end
+    subgraph S7["7 · COMPONENT LOCATION VERIFICATION"]
+        direction LR
+        G1["Local search window"]:::ext
+        G2["Part fitting (template / circle / hexagon / keypoints)"]:::ext
+        G3["Measured position in part frame (mm)"]:::ext
+        G4["dx, dy, |dp|, dθ + uncertainty"]:::ext
+    end
+    subgraph S8["8 · COMPONENT DIMENSIONAL VERIFICATION"]
+        direction LR
+        H1["Sub-pixel edge profiles along CAD normals"]:::ext
+        H2["Primitive fitting (lines, circles, across-flats)"]:::ext
+        H3["Pixel → mm conversion"]:::ext
+        H4["Measured dimension + uncertainty"]:::ext
+    end
+    subgraph S9["9 · TOLERANCE & UNCERTAINTY EVALUATION"]
+        direction LR
+        I1["Tolerance table (LSL / USL, T_pos)"]:::ext
+        I2["Uncertainty budget (GUM): u_c, U = k·u_c"]:::ext
+        I3["Guard bands (ISO 14253-1)"]:::ext
+    end
+    subgraph S10["10 · FINAL DECISION ENGINE"]
+        direction LR
+        J1["Presence decision PRESENT / ABSENT / UNCERTAIN"]:::impl
+        J2["Registration & visibility gates"]:::impl
+        J3["MISPLACED / OVERSIZED / UNDERSIZED / UNCERTAIN"]:::ext
+    end
+    subgraph S11["11 · INSPECTION REPORTS & DASHBOARD"]
+        direction LR
+        K1["Annotated images, evidence gallery"]:::impl
+        K2["CSV / JSON reports (inspection, visibility, registration)"]:::impl
+        K3["Streamlit dashboard"]:::impl
+        K4["Deviation plots, SPC, MES / QMS export"]:::ext
+    end
+
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9 --> S10 --> S11
+    S4 -. "registration unreliable → all UNCERTAIN" .-> S10
