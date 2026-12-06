@@ -1,0 +1,31 @@
+{
+  "_source": "Manual visual inspection of the supplied photographs by the developer. These are NOT supplier ground-truth labels; they are used only to cross-check the pipeline output and are never read by the detection algorithm.",
+  "_scope": "Only components with a valid visible region in the CAD mask are labelled. Values: present | absent.",
+  "dataset": {
+    "BG_00": {
+      "_note": "Reference photo: all five front bolt heads with washers, left-edge nut and inner-right nut + bolt stub visible. An extra nut on the inner-left wall is visible in the photo but has no visible CAD region (not part of the expected set).",
+      "default": "present"
+    },
+    "BG_00_TestImage": {
+      "_note": "Top-right washer and bolt head digitally removed (flat paint patch).",
+      "default": "present",
+      "absent": ["large_washer_1", "hex nut style 1 gradeab_iso-7_BRep_1.021"]
+    },
+    "BG_00_TestImage2": {
+      "_note": "Top-right washer/bolt surrounded by a retouched grey patch, but washer and bolt head are still clearly visible.",
+      "default": "present"
+    },
+    "BG_00_TestImage3": {
+      "_note": "Top-left bolt head scribbled/painted out; its washer is still visible.",
+      "default": "present",
+      "absent": ["hex nut style 1 gradeab_iso-7_BRep_1.017"]
+    }
+  },
+  "dataset/TestCase2": {
+    "BG_00": {
+      "_note": "Rear plate: the two upper plate bolts are missing (empty holes visible); lower two present.",
+      "default": "present",
+      "absent": ["Bolts_M8_1", "Bolts_M8_2"]
+    }
+  }
+}
