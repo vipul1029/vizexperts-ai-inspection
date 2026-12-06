@@ -1,0 +1,757 @@
+{
+  "files": [
+    {
+      "role": "cad",
+      "filename": "FG_00.png",
+      "format": "PNG",
+      "size_bytes": 4756494,
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "role": "mask",
+      "filename": "Mask_00_00.bmp",
+      "format": "BMP",
+      "size_bytes": 48771126,
+      "width": 4032,
+      "height": 3024,
+      "channels": 3
+    },
+    {
+      "role": "json",
+      "filename": "0000.json",
+      "format": "JSON",
+      "size_bytes": 2832
+    },
+    {
+      "role": "real:BG_00",
+      "filename": "BG_00.png",
+      "format": "PNG",
+      "size_bytes": 6317610,
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "role": "real:BG_00_TestImage",
+      "filename": "BG_00_TestImage.png",
+      "format": "PNG",
+      "size_bytes": 5424269,
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "role": "real:BG_00_TestImage2",
+      "filename": "BG_00_TestImage2.png",
+      "format": "PNG",
+      "size_bytes": 5512418,
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "role": "real:BG_00_TestImage3",
+      "filename": "BG_00_TestImage3.png",
+      "format": "PNG",
+      "size_bytes": 7236647,
+      "width": 4032,
+      "height": 3024
+    }
+  ],
+  "mask_decoding": {
+    "raw_shape": [
+      3024,
+      4032,
+      3
+    ],
+    "dtype": "uint8",
+    "encoding": "single_varying_channel",
+    "label_channel": "R",
+    "notes": [
+      "Labels stored in R channel; B, G constant"
+    ]
+  },
+  "mask_unique_values_including_background": 30,
+  "mask_unique_component_values": 29,
+  "mask_value_pixel_counts": {
+    "0": 9276427,
+    "1": 4333,
+    "2": 2672169,
+    "3": 358,
+    "4": 700,
+    "5": 531,
+    "6": 14443,
+    "7": 25535,
+    "8": 12775,
+    "9": 17200,
+    "10": 23418,
+    "11": 291,
+    "12": 211,
+    "13": 199,
+    "14": 72,
+    "15": 105,
+    "16": 6916,
+    "17": 267,
+    "18": 114,
+    "19": 84,
+    "20": 394,
+    "21": 109,
+    "22": 20258,
+    "23": 24811,
+    "24": 30763,
+    "25": 31493,
+    "26": 20102,
+    "27": 3107,
+    "28": 18,
+    "32": 5565
+  },
+  "json_entries": 32,
+  "valid_components": 14,
+  "min_region_area_px": 243,
+  "components": [
+    {
+      "component_name": "side_cover",
+      "stencil_value": 1,
+      "raw_pixel_count": 4333,
+      "n_fragments": 925,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1254,
+        192,
+        1821,
+        1929
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (925 pieces, largest 181px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "box",
+      "stencil_value": 2,
+      "raw_pixel_count": 2672169,
+      "n_fragments": 1,
+      "visible_region_area": 2672169,
+      "bbox_xywh": [
+        1254,
+        193,
+        1821,
+        1928
+      ],
+      "raw_bbox_xywh": [
+        1254,
+        193,
+        1821,
+        1928
+      ],
+      "centroid_xy": [
+        2131.1,
+        1139.2
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "slanted_plate",
+      "stencil_value": 3,
+      "raw_pixel_count": 358,
+      "n_fragments": 262,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1404,
+        918,
+        1379,
+        1139
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (262 pieces, largest 12px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "small_washer_2",
+      "stencil_value": 4,
+      "raw_pixel_count": 700,
+      "n_fragments": 404,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1405,
+        878,
+        1531,
+        1180
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (404 pieces, largest 23px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "small_washer_1",
+      "stencil_value": 5,
+      "raw_pixel_count": 531,
+      "n_fragments": 291,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1517,
+        633,
+        1266,
+        1424
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (291 pieces, largest 28px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "large_washer_5",
+      "stencil_value": 6,
+      "raw_pixel_count": 14443,
+      "n_fragments": 334,
+      "visible_region_area": 13905,
+      "bbox_xywh": [
+        1517,
+        1897,
+        234,
+        159
+      ],
+      "raw_bbox_xywh": [
+        1405,
+        879,
+        1530,
+        1177
+      ],
+      "centroid_xy": [
+        1634.1,
+        1958.6
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (538 sliver px discarded)"
+    },
+    {
+      "component_name": "large_washer_4",
+      "stencil_value": 7,
+      "raw_pixel_count": 25535,
+      "n_fragments": 166,
+      "visible_region_area": 25289,
+      "bbox_xywh": [
+        1405,
+        919,
+        284,
+        257
+      ],
+      "raw_bbox_xywh": [
+        1243,
+        888,
+        1621,
+        1155
+      ],
+      "centroid_xy": [
+        1550.0,
+        1019.5
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (246 sliver px discarded)"
+    },
+    {
+      "component_name": "large_washer_3",
+      "stencil_value": 8,
+      "raw_pixel_count": 12775,
+      "n_fragments": 153,
+      "visible_region_area": 12537,
+      "bbox_xywh": [
+        2553,
+        1851,
+        229,
+        174
+      ],
+      "raw_bbox_xywh": [
+        1262,
+        879,
+        1673,
+        1213
+      ],
+      "centroid_xy": [
+        2657.7,
+        1909.2
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (238 sliver px discarded)"
+    },
+    {
+      "component_name": "large_washer_2",
+      "stencil_value": 9,
+      "raw_pixel_count": 17200,
+      "n_fragments": 71,
+      "visible_region_area": 17071,
+      "bbox_xywh": [
+        2040,
+        1433,
+        251,
+        209
+      ],
+      "raw_bbox_xywh": [
+        1554,
+        633,
+        1095,
+        1420
+      ],
+      "centroid_xy": [
+        2158.9,
+        1506.6
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (129 sliver px discarded)"
+    },
+    {
+      "component_name": "large_washer_1",
+      "stencil_value": 10,
+      "raw_pixel_count": 23418,
+      "n_fragments": 1,
+      "visible_region_area": 23418,
+      "bbox_xywh": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "raw_bbox_xywh": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "centroid_xy": [
+        2781.7,
+        978.7
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "M10_nuts_5",
+      "stencil_value": 11,
+      "raw_pixel_count": 291,
+      "n_fragments": 199,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1450,
+        961,
+        1387,
+        1096
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (199 pieces, largest 17px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M10_nuts_4",
+      "stencil_value": 12,
+      "raw_pixel_count": 211,
+      "n_fragments": 157,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2079,
+        633,
+        674,
+        1409
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (157 pieces, largest 10px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M10_nuts_3",
+      "stencil_value": 13,
+      "raw_pixel_count": 199,
+      "n_fragments": 130,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1243,
+        890,
+        1674,
+        1098
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (130 pieces, largest 27px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M10_nuts_2",
+      "stencil_value": 14,
+      "raw_pixel_count": 72,
+      "n_fragments": 52,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1261,
+        888,
+        445,
+        1204
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (52 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M10_nuts_1",
+      "stencil_value": 15,
+      "raw_pixel_count": 105,
+      "n_fragments": 66,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        143
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (66 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M8_nuts_3",
+      "stencil_value": 16,
+      "raw_pixel_count": 6916,
+      "n_fragments": 225,
+      "visible_region_area": 6480,
+      "bbox_xywh": [
+        2576,
+        634,
+        72,
+        111
+      ],
+      "raw_bbox_xywh": [
+        1450,
+        634,
+        1198,
+        1421
+      ],
+      "centroid_xy": [
+        2614.8,
+        688.7
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (436 sliver px discarded)"
+    },
+    {
+      "component_name": "M8_nuts_6",
+      "stencil_value": 17,
+      "raw_pixel_count": 267,
+      "n_fragments": 156,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2494,
+        659,
+        423,
+        1383
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (156 pieces, largest 7px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M8_nuts_5",
+      "stencil_value": 18,
+      "raw_pixel_count": 114,
+      "n_fragments": 93,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2143,
+        1104,
+        725,
+        914
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (93 pieces, largest 5px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M8_nuts_4",
+      "stencil_value": 19,
+      "raw_pixel_count": 84,
+      "n_fragments": 69,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2080,
+        1470,
+        180,
+        158
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (69 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M8_nuts_1",
+      "stencil_value": 20,
+      "raw_pixel_count": 394,
+      "n_fragments": 256,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1244,
+        659,
+        1672,
+        1432
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (256 pieces, largest 24px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "M8_nuts_2",
+      "stencil_value": 21,
+      "raw_pixel_count": 109,
+      "n_fragments": 62,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        1261,
+        889,
+        451,
+        1164
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (62 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "raw_pixel_count": 20258,
+      "n_fragments": 1,
+      "visible_region_area": 20258,
+      "bbox_xywh": [
+        2589,
+        1883,
+        173,
+        159
+      ],
+      "raw_bbox_xywh": [
+        2589,
+        1883,
+        173,
+        159
+      ],
+      "centroid_xy": [
+        2674.7,
+        1963.2
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "raw_pixel_count": 24811,
+      "n_fragments": 1,
+      "visible_region_area": 24811,
+      "bbox_xywh": [
+        2080,
+        1471,
+        180,
+        182
+      ],
+      "raw_bbox_xywh": [
+        2080,
+        1471,
+        180,
+        182
+      ],
+      "centroid_xy": [
+        2168.8,
+        1562.6
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "raw_pixel_count": 30763,
+      "n_fragments": 54,
+      "visible_region_area": 30683,
+      "bbox_xywh": [
+        2698,
+        931,
+        218,
+        193
+      ],
+      "raw_bbox_xywh": [
+        2494,
+        660,
+        422,
+        464
+      ],
+      "centroid_xy": [
+        2807.0,
+        1027.3
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region (80 sliver px discarded)"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "raw_pixel_count": 31493,
+      "n_fragments": 1,
+      "visible_region_area": 31493,
+      "bbox_xywh": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "raw_bbox_xywh": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "centroid_xy": [
+        1544.8,
+        1069.3
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "raw_pixel_count": 20102,
+      "n_fragments": 1,
+      "visible_region_area": 20102,
+      "bbox_xywh": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "raw_bbox_xywh": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "centroid_xy": [
+        1633.2,
+        2011.6
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "raw_pixel_count": 3107,
+      "n_fragments": 1,
+      "visible_region_area": 3107,
+      "bbox_xywh": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "raw_bbox_xywh": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "centroid_xy": [
+        1258.6,
+        958.8
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "raw_pixel_count": 18,
+      "n_fragments": 10,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": [
+        2575,
+        659,
+        16,
+        63
+      ],
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Only scattered fragments (10 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "raw_pixel_count": 0,
+      "n_fragments": 0,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": null,
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Stencil value not present in mask"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "raw_pixel_count": 0,
+      "n_fragments": 0,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": null,
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Stencil value not present in mask"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "raw_pixel_count": 0,
+      "n_fragments": 0,
+      "visible_region_area": 0,
+      "bbox_xywh": null,
+      "raw_bbox_xywh": null,
+      "centroid_xy": null,
+      "valid_mask_region": false,
+      "remarks": "Stencil value not present in mask"
+    },
+    {
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "raw_pixel_count": 5565,
+      "n_fragments": 1,
+      "visible_region_area": 5565,
+      "bbox_xywh": [
+        2494,
+        660,
+        97,
+        64
+      ],
+      "raw_bbox_xywh": [
+        2494,
+        660,
+        97,
+        64
+      ],
+      "centroid_xy": [
+        2542.4,
+        691.2
+      ],
+      "valid_mask_region": true,
+      "remarks": "Valid visible region"
+    }
+  ],
+  "inconsistencies": [
+    "JSON stencil values with no mask pixels: [29, 30, 31]",
+    "Stencil values present only as anti-aliasing slivers (part hidden in CAD view): [1, 3, 4, 5, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 28]",
+    "Assignment text lists .webp files; the supplied images are PNG (handled transparently)."
+  ]
+}

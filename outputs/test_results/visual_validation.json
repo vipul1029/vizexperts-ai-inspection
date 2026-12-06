@@ -1,0 +1,128 @@
+{
+  "source": "visual_annotations.json",
+  "note": "Manual visual inspection of the supplied photographs by the developer. These are NOT supplier ground-truth labels; they are used only to cross-check the pipeline output and are never read by the detection algorithm.",
+  "totals": {
+    "agree": 63,
+    "uncertain": 1,
+    "missed_defect": 0,
+    "false_alarm": 0,
+    "unlabelled": 0
+  },
+  "images": [
+    {
+      "dataset": "dataset",
+      "image": "BG_00",
+      "overall_status": "PASS",
+      "agree": [
+        "#2 box (visual: present, system: PRESENT)",
+        "#6 large_washer_5 (visual: present, system: PRESENT)",
+        "#7 large_washer_4 (visual: present, system: PRESENT)",
+        "#8 large_washer_3 (visual: present, system: PRESENT)",
+        "#9 large_washer_2 (visual: present, system: PRESENT)",
+        "#10 large_washer_1 (visual: present, system: PRESENT)",
+        "#16 M8_nuts_3 (visual: present, system: PRESENT)",
+        "#22 hex nut style 1 gradeab_iso-7_BRep_1.019 (visual: present, system: PRESENT)",
+        "#23 hex nut style 1 gradeab_iso-7_BRep_1.020 (visual: present, system: PRESENT)",
+        "#24 hex nut style 1 gradeab_iso-7_BRep_1.021 (visual: present, system: PRESENT)",
+        "#25 hex nut style 1 gradeab_iso-7_BRep_1.017 (visual: present, system: PRESENT)",
+        "#26 hex nut style 1 gradeab_iso-7_BRep_1.018 (visual: present, system: PRESENT)",
+        "#27 hex nut style 1 gradeab_iso-7_BRep_1.003 (visual: present, system: PRESENT)",
+        "#32 hex nut style 1 gradeab_iso-7_BRep_1.028 (visual: present, system: PRESENT)"
+      ],
+      "uncertain": [],
+      "missed_defect": [],
+      "false_alarm": []
+    },
+    {
+      "dataset": "dataset",
+      "image": "BG_00_TestImage",
+      "overall_status": "FAIL",
+      "agree": [
+        "#2 box (visual: present, system: PRESENT)",
+        "#6 large_washer_5 (visual: present, system: PRESENT)",
+        "#7 large_washer_4 (visual: present, system: PRESENT)",
+        "#8 large_washer_3 (visual: present, system: PRESENT)",
+        "#9 large_washer_2 (visual: present, system: PRESENT)",
+        "#10 large_washer_1 (visual: absent, system: ABSENT)",
+        "#16 M8_nuts_3 (visual: present, system: PRESENT)",
+        "#22 hex nut style 1 gradeab_iso-7_BRep_1.019 (visual: present, system: PRESENT)",
+        "#23 hex nut style 1 gradeab_iso-7_BRep_1.020 (visual: present, system: PRESENT)",
+        "#24 hex nut style 1 gradeab_iso-7_BRep_1.021 (visual: absent, system: ABSENT)",
+        "#25 hex nut style 1 gradeab_iso-7_BRep_1.017 (visual: present, system: PRESENT)",
+        "#26 hex nut style 1 gradeab_iso-7_BRep_1.018 (visual: present, system: PRESENT)",
+        "#27 hex nut style 1 gradeab_iso-7_BRep_1.003 (visual: present, system: PRESENT)",
+        "#32 hex nut style 1 gradeab_iso-7_BRep_1.028 (visual: present, system: PRESENT)"
+      ],
+      "uncertain": [],
+      "missed_defect": [],
+      "false_alarm": []
+    },
+    {
+      "dataset": "dataset",
+      "image": "BG_00_TestImage2",
+      "overall_status": "PASS",
+      "agree": [
+        "#2 box (visual: present, system: PRESENT)",
+        "#6 large_washer_5 (visual: present, system: PRESENT)",
+        "#7 large_washer_4 (visual: present, system: PRESENT)",
+        "#8 large_washer_3 (visual: present, system: PRESENT)",
+        "#9 large_washer_2 (visual: present, system: PRESENT)",
+        "#10 large_washer_1 (visual: present, system: PRESENT)",
+        "#16 M8_nuts_3 (visual: present, system: PRESENT)",
+        "#22 hex nut style 1 gradeab_iso-7_BRep_1.019 (visual: present, system: PRESENT)",
+        "#23 hex nut style 1 gradeab_iso-7_BRep_1.020 (visual: present, system: PRESENT)",
+        "#24 hex nut style 1 gradeab_iso-7_BRep_1.021 (visual: present, system: PRESENT)",
+        "#25 hex nut style 1 gradeab_iso-7_BRep_1.017 (visual: present, system: PRESENT)",
+        "#26 hex nut style 1 gradeab_iso-7_BRep_1.018 (visual: present, system: PRESENT)",
+        "#27 hex nut style 1 gradeab_iso-7_BRep_1.003 (visual: present, system: PRESENT)",
+        "#32 hex nut style 1 gradeab_iso-7_BRep_1.028 (visual: present, system: PRESENT)"
+      ],
+      "uncertain": [],
+      "missed_defect": [],
+      "false_alarm": []
+    },
+    {
+      "dataset": "dataset",
+      "image": "BG_00_TestImage3",
+      "overall_status": "REVIEW",
+      "agree": [
+        "#2 box (visual: present, system: PRESENT)",
+        "#6 large_washer_5 (visual: present, system: PRESENT)",
+        "#7 large_washer_4 (visual: present, system: PRESENT)",
+        "#8 large_washer_3 (visual: present, system: PRESENT)",
+        "#9 large_washer_2 (visual: present, system: PRESENT)",
+        "#10 large_washer_1 (visual: present, system: PRESENT)",
+        "#16 M8_nuts_3 (visual: present, system: PRESENT)",
+        "#22 hex nut style 1 gradeab_iso-7_BRep_1.019 (visual: present, system: PRESENT)",
+        "#23 hex nut style 1 gradeab_iso-7_BRep_1.020 (visual: present, system: PRESENT)",
+        "#24 hex nut style 1 gradeab_iso-7_BRep_1.021 (visual: present, system: PRESENT)",
+        "#26 hex nut style 1 gradeab_iso-7_BRep_1.018 (visual: present, system: PRESENT)",
+        "#27 hex nut style 1 gradeab_iso-7_BRep_1.003 (visual: present, system: PRESENT)",
+        "#32 hex nut style 1 gradeab_iso-7_BRep_1.028 (visual: present, system: PRESENT)"
+      ],
+      "uncertain": [
+        "#25 hex nut style 1 gradeab_iso-7_BRep_1.017 (visual: absent, system: UNCERTAIN)"
+      ],
+      "missed_defect": [],
+      "false_alarm": []
+    },
+    {
+      "dataset": "dataset/TestCase2",
+      "image": "BG_00",
+      "overall_status": "FAIL",
+      "agree": [
+        "#2 Side cover-1 (visual: present, system: PRESENT)",
+        "#15 Bolts_M10_5 (visual: present, system: PRESENT)",
+        "#19 Bolts_M10_1 (visual: present, system: PRESENT)",
+        "#28 Bolts_M8_4 (visual: present, system: PRESENT)",
+        "#29 Bolts_M8_3 (visual: present, system: PRESENT)",
+        "#30 Bolts_M8_2 (visual: absent, system: ABSENT)",
+        "#31 Bolts_M8_1 (visual: absent, system: ABSENT)",
+        "#32 Box (visual: present, system: PRESENT)"
+      ],
+      "uncertain": [],
+      "missed_defect": [],
+      "false_alarm": []
+    }
+  ]
+}

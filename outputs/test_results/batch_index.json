@@ -1,0 +1,626 @@
+{
+  "main__BG_00": {
+    "summary": {
+      "cad_image": "FG_00.png",
+      "real_image": "BG_00.png",
+      "generated_utc": "2026-12-06T05:37:26Z",
+      "overall_status": "PASS",
+      "total_json_components": 32,
+      "inspectable_components": 14,
+      "non_inspectable_components": 18,
+      "present": 14,
+      "absent": 0,
+      "uncertain": 0,
+      "registration": {
+        "method": "edge_refine",
+        "alignment_score": 0.8893,
+        "displaced_baseline_score": 0.6439,
+        "reliable": true
+      },
+      "missing_components": [],
+      "uncertain_components": [],
+      "not_inspectable_components": [
+        {
+          "name": "side_cover",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "slanted_plate",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_6",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+          "visibility": "NOT_IN_MASK"
+        }
+      ],
+      "unused_json_stencil_values": [
+        29,
+        30,
+        31
+      ],
+      "unexpected_mask_values": [],
+      "runtime_s": 11.56,
+      "score_note": "confidence_score is a heuristic evidence score in [0,1] (geometric evidence x sibling factor); it is NOT a calibrated probability."
+    },
+    "outputs": {
+      "cad_annotated": "outputs/cad/main_cad_annotated.jpg",
+      "real_inspection": "outputs/real/main__BG_00_real_inspection.jpg",
+      "missing_components": "outputs/real/main__BG_00_missing_components.jpg",
+      "side_by_side": "outputs/comparisons/main__BG_00_side_by_side.jpg",
+      "evidence_gallery": "outputs/evidence/main__BG_00_evidence_gallery.jpg",
+      "component_summary": "outputs/evidence/main__BG_00_component_summary.jpg",
+      "visibility_report": "outputs/evidence/main__BG_00_visibility_report.jpg",
+      "registration_check": "outputs/comparisons/main__BG_00_registration_check.jpg",
+      "csv": "outputs/reports/per_image/main__BG_00_report.csv",
+      "json": "outputs/reports/per_image/main__BG_00_report.json",
+      "summary": "outputs/reports/per_image/main__BG_00_summary.md"
+    }
+  },
+  "main__BG_00_TestImage": {
+    "summary": {
+      "cad_image": "FG_00.png",
+      "real_image": "BG_00_TestImage.png",
+      "generated_utc": "2026-12-06T05:37:42Z",
+      "overall_status": "FAIL",
+      "total_json_components": 32,
+      "inspectable_components": 14,
+      "non_inspectable_components": 18,
+      "present": 12,
+      "absent": 2,
+      "uncertain": 0,
+      "registration": {
+        "method": "edge_refine",
+        "alignment_score": 0.8733,
+        "displaced_baseline_score": 0.636,
+        "reliable": true
+      },
+      "missing_components": [
+        "large_washer_1",
+        "hex nut style 1 gradeab_iso-7_BRep_1.021"
+      ],
+      "uncertain_components": [],
+      "not_inspectable_components": [
+        {
+          "name": "side_cover",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "slanted_plate",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_6",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+          "visibility": "NOT_IN_MASK"
+        }
+      ],
+      "unused_json_stencil_values": [
+        29,
+        30,
+        31
+      ],
+      "unexpected_mask_values": [],
+      "runtime_s": 10.05,
+      "score_note": "confidence_score is a heuristic evidence score in [0,1] (geometric evidence x sibling factor); it is NOT a calibrated probability."
+    },
+    "outputs": {
+      "real_inspection": "outputs/real/main__BG_00_TestImage_real_inspection.jpg",
+      "missing_components": "outputs/real/main__BG_00_TestImage_missing_components.jpg",
+      "side_by_side": "outputs/comparisons/main__BG_00_TestImage_side_by_side.jpg",
+      "evidence_gallery": "outputs/evidence/main__BG_00_TestImage_evidence_gallery.jpg",
+      "component_summary": "outputs/evidence/main__BG_00_TestImage_component_summary.jpg",
+      "visibility_report": "outputs/evidence/main__BG_00_TestImage_visibility_report.jpg",
+      "registration_check": "outputs/comparisons/main__BG_00_TestImage_registration_check.jpg",
+      "csv": "outputs/reports/per_image/main__BG_00_TestImage_report.csv",
+      "json": "outputs/reports/per_image/main__BG_00_TestImage_report.json",
+      "summary": "outputs/reports/per_image/main__BG_00_TestImage_summary.md"
+    }
+  },
+  "main__BG_00_TestImage2": {
+    "summary": {
+      "cad_image": "FG_00.png",
+      "real_image": "BG_00_TestImage2.png",
+      "generated_utc": "2026-12-06T05:37:57Z",
+      "overall_status": "PASS",
+      "total_json_components": 32,
+      "inspectable_components": 14,
+      "non_inspectable_components": 18,
+      "present": 14,
+      "absent": 0,
+      "uncertain": 0,
+      "registration": {
+        "method": "edge_refine",
+        "alignment_score": 0.8769,
+        "displaced_baseline_score": 0.6377,
+        "reliable": true
+      },
+      "missing_components": [],
+      "uncertain_components": [],
+      "not_inspectable_components": [
+        {
+          "name": "side_cover",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "slanted_plate",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_6",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+          "visibility": "NOT_IN_MASK"
+        }
+      ],
+      "unused_json_stencil_values": [
+        29,
+        30,
+        31
+      ],
+      "unexpected_mask_values": [],
+      "runtime_s": 9.77,
+      "score_note": "confidence_score is a heuristic evidence score in [0,1] (geometric evidence x sibling factor); it is NOT a calibrated probability."
+    },
+    "outputs": {
+      "real_inspection": "outputs/real/main__BG_00_TestImage2_real_inspection.jpg",
+      "missing_components": "outputs/real/main__BG_00_TestImage2_missing_components.jpg",
+      "side_by_side": "outputs/comparisons/main__BG_00_TestImage2_side_by_side.jpg",
+      "evidence_gallery": "outputs/evidence/main__BG_00_TestImage2_evidence_gallery.jpg",
+      "component_summary": "outputs/evidence/main__BG_00_TestImage2_component_summary.jpg",
+      "visibility_report": "outputs/evidence/main__BG_00_TestImage2_visibility_report.jpg",
+      "registration_check": "outputs/comparisons/main__BG_00_TestImage2_registration_check.jpg",
+      "csv": "outputs/reports/per_image/main__BG_00_TestImage2_report.csv",
+      "json": "outputs/reports/per_image/main__BG_00_TestImage2_report.json",
+      "summary": "outputs/reports/per_image/main__BG_00_TestImage2_summary.md"
+    }
+  },
+  "main__BG_00_TestImage3": {
+    "summary": {
+      "cad_image": "FG_00.png",
+      "real_image": "BG_00_TestImage3.png",
+      "generated_utc": "2026-12-06T05:38:12Z",
+      "overall_status": "REVIEW",
+      "total_json_components": 32,
+      "inspectable_components": 14,
+      "non_inspectable_components": 18,
+      "present": 13,
+      "absent": 0,
+      "uncertain": 1,
+      "registration": {
+        "method": "edge_refine",
+        "alignment_score": 0.8875,
+        "displaced_baseline_score": 0.6404,
+        "reliable": true
+      },
+      "missing_components": [],
+      "uncertain_components": [
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "reason": "Outline confirmed (support 0.77) but appearance differs strongly from sibling parts (similarity 0.82): manual review"
+        }
+      ],
+      "not_inspectable_components": [
+        {
+          "name": "side_cover",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "slanted_plate",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "small_washer_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M10_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_6",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "M8_nuts_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+          "visibility": "NOT_IN_MASK"
+        }
+      ],
+      "unused_json_stencil_values": [
+        29,
+        30,
+        31
+      ],
+      "unexpected_mask_values": [],
+      "runtime_s": 9.92,
+      "score_note": "confidence_score is a heuristic evidence score in [0,1] (geometric evidence x sibling factor); it is NOT a calibrated probability."
+    },
+    "outputs": {
+      "real_inspection": "outputs/real/main__BG_00_TestImage3_real_inspection.jpg",
+      "missing_components": "outputs/real/main__BG_00_TestImage3_missing_components.jpg",
+      "side_by_side": "outputs/comparisons/main__BG_00_TestImage3_side_by_side.jpg",
+      "evidence_gallery": "outputs/evidence/main__BG_00_TestImage3_evidence_gallery.jpg",
+      "component_summary": "outputs/evidence/main__BG_00_TestImage3_component_summary.jpg",
+      "visibility_report": "outputs/evidence/main__BG_00_TestImage3_visibility_report.jpg",
+      "registration_check": "outputs/comparisons/main__BG_00_TestImage3_registration_check.jpg",
+      "csv": "outputs/reports/per_image/main__BG_00_TestImage3_report.csv",
+      "json": "outputs/reports/per_image/main__BG_00_TestImage3_report.json",
+      "summary": "outputs/reports/per_image/main__BG_00_TestImage3_summary.md"
+    }
+  },
+  "TestCase2__BG_00": {
+    "summary": {
+      "cad_image": "FG_00.png",
+      "real_image": "BG_00.png",
+      "generated_utc": "2026-12-06T05:38:23Z",
+      "overall_status": "FAIL",
+      "total_json_components": 32,
+      "inspectable_components": 8,
+      "non_inspectable_components": 24,
+      "present": 6,
+      "absent": 2,
+      "uncertain": 0,
+      "registration": {
+        "method": "edge_refine",
+        "alignment_score": 0.9526,
+        "displaced_baseline_score": 0.7871,
+        "reliable": true
+      },
+      "missing_components": [
+        "Bolts_M8_2",
+        "Bolts_M8_1"
+      ],
+      "uncertain_components": [],
+      "not_inspectable_components": [
+        {
+          "name": "Side cover 2",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Large_washer-2",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Large_washer-3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Large_washer-4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Large_washer-5",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Large_washer-1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Small_Washer_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Small_Washer_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M10_5",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Nuts_M10_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M10_3",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Nuts_M10_2",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Nuts_M10_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Bolts_M10_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Bolts_M10_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Bolts_M10_2",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Nuts_M8_6",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Nuts_M8_5",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M8_4",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M8_3",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M8_2",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Nuts_M8_1",
+          "visibility": "NOT_VISIBLE_IN_CAD_VIEW"
+        },
+        {
+          "name": "Bolts_M8_6",
+          "visibility": "NOT_IN_MASK"
+        },
+        {
+          "name": "Bolts_M8_5",
+          "visibility": "NOT_IN_MASK"
+        }
+      ],
+      "unused_json_stencil_values": [
+        1,
+        3,
+        6,
+        10,
+        12,
+        13,
+        18,
+        20,
+        26,
+        27
+      ],
+      "unexpected_mask_values": [],
+      "runtime_s": 5.61,
+      "score_note": "confidence_score is a heuristic evidence score in [0,1] (geometric evidence x sibling factor); it is NOT a calibrated probability."
+    },
+    "outputs": {
+      "cad_annotated": "outputs/cad/TestCase2_cad_annotated.jpg",
+      "real_inspection": "outputs/real/TestCase2__BG_00_real_inspection.jpg",
+      "missing_components": "outputs/real/TestCase2__BG_00_missing_components.jpg",
+      "side_by_side": "outputs/comparisons/TestCase2__BG_00_side_by_side.jpg",
+      "evidence_gallery": "outputs/evidence/TestCase2__BG_00_evidence_gallery.jpg",
+      "component_summary": "outputs/evidence/TestCase2__BG_00_component_summary.jpg",
+      "visibility_report": "outputs/evidence/TestCase2__BG_00_visibility_report.jpg",
+      "registration_check": "outputs/comparisons/TestCase2__BG_00_registration_check.jpg",
+      "csv": "outputs/reports/per_image/TestCase2__BG_00_report.csv",
+      "json": "outputs/reports/per_image/TestCase2__BG_00_report.json",
+      "summary": "outputs/reports/per_image/TestCase2__BG_00_summary.md"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+dataset,image,component_id,component_name,raw_pixel_count,n_fragments,visible_region_area,cad_bbox,cad_mask_valid,visibility_status,outline_points_used,outline_points_total,detected_status,reason
+dataset,BG_00.png,1,side_cover,4333,925,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (925 pieces, largest 181px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,2,box,2672169,1,2672169,"x=1254,y=193,w=1821,h=1928",True,VISIBLE,2081,3079,PRESENT,inspectable
+dataset,BG_00.png,3,slanted_plate,358,262,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (262 pieces, largest 12px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,4,small_washer_2,700,404,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (404 pieces, largest 23px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,5,small_washer_1,531,291,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (291 pieces, largest 28px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,6,large_washer_5,14443,334,13905,"x=1517,y=1897,w=234,h=159",True,VISIBLE,93,190,PRESENT,inspectable
+dataset,BG_00.png,7,large_washer_4,25535,166,25289,"x=1405,y=919,w=284,h=257",True,VISIBLE,125,337,PRESENT,inspectable
+dataset,BG_00.png,8,large_washer_3,12775,153,12537,"x=2553,y=1851,w=229,h=174",True,VISIBLE,77,191,PRESENT,inspectable
+dataset,BG_00.png,9,large_washer_2,17200,71,17071,"x=2040,y=1433,w=251,h=209",True,VISIBLE,101,236,PRESENT,inspectable
+dataset,BG_00.png,10,large_washer_1,23418,1,23418,"x=2658,y=879,w=277,h=255",True,VISIBLE,134,308,PRESENT,inspectable
+dataset,BG_00.png,11,M10_nuts_5,291,199,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (199 pieces, largest 17px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,12,M10_nuts_4,211,157,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (157 pieces, largest 10px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,13,M10_nuts_3,199,130,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (130 pieces, largest 27px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,14,M10_nuts_2,72,52,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (52 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,15,M10_nuts_1,105,66,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (66 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,16,M8_nuts_3,6916,225,6480,"x=2576,y=634,w=72,h=111",True,VISIBLE,49,83,PRESENT,inspectable
+dataset,BG_00.png,17,M8_nuts_6,267,156,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (156 pieces, largest 7px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,18,M8_nuts_5,114,93,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (93 pieces, largest 5px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,19,M8_nuts_4,84,69,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (69 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,20,M8_nuts_1,394,256,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (256 pieces, largest 24px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,21,M8_nuts_2,109,62,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (62 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,20258,1,20258,"x=2589,y=1883,w=173,h=159",True,VISIBLE,104,118,PRESENT,inspectable
+dataset,BG_00.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,24811,1,24811,"x=2080,y=1471,w=180,h=182",True,VISIBLE,129,132,PRESENT,inspectable
+dataset,BG_00.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,30763,54,30683,"x=2698,y=931,w=218,h=193",True,VISIBLE,122,143,PRESENT,inspectable
+dataset,BG_00.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,31493,1,31493,"x=1450,y=962,w=191,h=213",True,VISIBLE,149,149,PRESENT,inspectable
+dataset,BG_00.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,20102,1,20102,"x=1555,y=1931,w=157,h=160",True,VISIBLE,121,121,PRESENT,inspectable
+dataset,BG_00.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,3107,1,3107,"x=1244,y=889,w=36,h=131",True,VISIBLE,31,71,PRESENT,inspectable
+dataset,BG_00.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,18,10,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (10 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,5565,1,5565,"x=2494,y=660,w=97,h=64",True,VISIBLE,44,75,PRESENT,inspectable
+dataset,BG_00_TestImage.png,1,side_cover,4333,925,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (925 pieces, largest 181px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,2,box,2672169,1,2672169,"x=1254,y=193,w=1821,h=1928",True,VISIBLE,2081,3079,PRESENT,inspectable
+dataset,BG_00_TestImage.png,3,slanted_plate,358,262,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (262 pieces, largest 12px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,4,small_washer_2,700,404,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (404 pieces, largest 23px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,5,small_washer_1,531,291,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (291 pieces, largest 28px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,6,large_washer_5,14443,334,13905,"x=1517,y=1897,w=234,h=159",True,VISIBLE,93,190,PRESENT,inspectable
+dataset,BG_00_TestImage.png,7,large_washer_4,25535,166,25289,"x=1405,y=919,w=284,h=257",True,VISIBLE,125,337,PRESENT,inspectable
+dataset,BG_00_TestImage.png,8,large_washer_3,12775,153,12537,"x=2553,y=1851,w=229,h=174",True,VISIBLE,77,191,PRESENT,inspectable
+dataset,BG_00_TestImage.png,9,large_washer_2,17200,71,17071,"x=2040,y=1433,w=251,h=209",True,VISIBLE,101,236,PRESENT,inspectable
+dataset,BG_00_TestImage.png,10,large_washer_1,23418,1,23418,"x=2658,y=879,w=277,h=255",True,VISIBLE,134,308,ABSENT,inspectable
+dataset,BG_00_TestImage.png,11,M10_nuts_5,291,199,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (199 pieces, largest 17px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,12,M10_nuts_4,211,157,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (157 pieces, largest 10px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,13,M10_nuts_3,199,130,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (130 pieces, largest 27px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,14,M10_nuts_2,72,52,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (52 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,15,M10_nuts_1,105,66,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (66 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,16,M8_nuts_3,6916,225,6480,"x=2576,y=634,w=72,h=111",True,VISIBLE,49,83,PRESENT,inspectable
+dataset,BG_00_TestImage.png,17,M8_nuts_6,267,156,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (156 pieces, largest 7px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,18,M8_nuts_5,114,93,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (93 pieces, largest 5px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,19,M8_nuts_4,84,69,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (69 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,20,M8_nuts_1,394,256,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (256 pieces, largest 24px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,21,M8_nuts_2,109,62,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (62 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,20258,1,20258,"x=2589,y=1883,w=173,h=159",True,VISIBLE,104,118,PRESENT,inspectable
+dataset,BG_00_TestImage.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,24811,1,24811,"x=2080,y=1471,w=180,h=182",True,VISIBLE,129,132,PRESENT,inspectable
+dataset,BG_00_TestImage.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,30763,54,30683,"x=2698,y=931,w=218,h=193",True,VISIBLE,122,143,ABSENT,inspectable
+dataset,BG_00_TestImage.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,31493,1,31493,"x=1450,y=962,w=191,h=213",True,VISIBLE,149,149,PRESENT,inspectable
+dataset,BG_00_TestImage.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,20102,1,20102,"x=1555,y=1931,w=157,h=160",True,VISIBLE,121,121,PRESENT,inspectable
+dataset,BG_00_TestImage.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,3107,1,3107,"x=1244,y=889,w=36,h=131",True,VISIBLE,31,71,PRESENT,inspectable
+dataset,BG_00_TestImage.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,18,10,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (10 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,5565,1,5565,"x=2494,y=660,w=97,h=64",True,VISIBLE,44,75,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,1,side_cover,4333,925,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (925 pieces, largest 181px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,2,box,2672169,1,2672169,"x=1254,y=193,w=1821,h=1928",True,VISIBLE,2081,3079,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,3,slanted_plate,358,262,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (262 pieces, largest 12px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,4,small_washer_2,700,404,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (404 pieces, largest 23px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,5,small_washer_1,531,291,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (291 pieces, largest 28px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,6,large_washer_5,14443,334,13905,"x=1517,y=1897,w=234,h=159",True,VISIBLE,93,190,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,7,large_washer_4,25535,166,25289,"x=1405,y=919,w=284,h=257",True,VISIBLE,125,337,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,8,large_washer_3,12775,153,12537,"x=2553,y=1851,w=229,h=174",True,VISIBLE,77,191,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,9,large_washer_2,17200,71,17071,"x=2040,y=1433,w=251,h=209",True,VISIBLE,101,236,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,10,large_washer_1,23418,1,23418,"x=2658,y=879,w=277,h=255",True,VISIBLE,134,308,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,11,M10_nuts_5,291,199,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (199 pieces, largest 17px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,12,M10_nuts_4,211,157,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (157 pieces, largest 10px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,13,M10_nuts_3,199,130,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (130 pieces, largest 27px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,14,M10_nuts_2,72,52,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (52 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,15,M10_nuts_1,105,66,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (66 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,16,M8_nuts_3,6916,225,6480,"x=2576,y=634,w=72,h=111",True,VISIBLE,49,83,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,17,M8_nuts_6,267,156,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (156 pieces, largest 7px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,18,M8_nuts_5,114,93,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (93 pieces, largest 5px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,19,M8_nuts_4,84,69,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (69 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,20,M8_nuts_1,394,256,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (256 pieces, largest 24px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,21,M8_nuts_2,109,62,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (62 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,20258,1,20258,"x=2589,y=1883,w=173,h=159",True,VISIBLE,104,118,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,24811,1,24811,"x=2080,y=1471,w=180,h=182",True,VISIBLE,129,132,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,30763,54,30683,"x=2698,y=931,w=218,h=193",True,VISIBLE,122,143,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,31493,1,31493,"x=1450,y=962,w=191,h=213",True,VISIBLE,149,149,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,20102,1,20102,"x=1555,y=1931,w=157,h=160",True,VISIBLE,121,121,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,3107,1,3107,"x=1244,y=889,w=36,h=131",True,VISIBLE,31,71,PRESENT,inspectable
+dataset,BG_00_TestImage2.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,18,10,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (10 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage2.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage2.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage2.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage2.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,5565,1,5565,"x=2494,y=660,w=97,h=64",True,VISIBLE,44,75,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,1,side_cover,4333,925,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (925 pieces, largest 181px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,2,box,2672169,1,2672169,"x=1254,y=193,w=1821,h=1928",True,VISIBLE,2081,3079,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,3,slanted_plate,358,262,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (262 pieces, largest 12px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,4,small_washer_2,700,404,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (404 pieces, largest 23px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,5,small_washer_1,531,291,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (291 pieces, largest 28px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,6,large_washer_5,14443,334,13905,"x=1517,y=1897,w=234,h=159",True,VISIBLE,93,190,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,7,large_washer_4,25535,166,25289,"x=1405,y=919,w=284,h=257",True,VISIBLE,125,337,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,8,large_washer_3,12775,153,12537,"x=2553,y=1851,w=229,h=174",True,VISIBLE,77,191,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,9,large_washer_2,17200,71,17071,"x=2040,y=1433,w=251,h=209",True,VISIBLE,101,236,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,10,large_washer_1,23418,1,23418,"x=2658,y=879,w=277,h=255",True,VISIBLE,134,308,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,11,M10_nuts_5,291,199,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (199 pieces, largest 17px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,12,M10_nuts_4,211,157,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (157 pieces, largest 10px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,13,M10_nuts_3,199,130,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (130 pieces, largest 27px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,14,M10_nuts_2,72,52,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (52 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,15,M10_nuts_1,105,66,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (66 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,16,M8_nuts_3,6916,225,6480,"x=2576,y=634,w=72,h=111",True,VISIBLE,49,83,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,17,M8_nuts_6,267,156,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (156 pieces, largest 7px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,18,M8_nuts_5,114,93,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (93 pieces, largest 5px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,19,M8_nuts_4,84,69,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (69 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,20,M8_nuts_1,394,256,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (256 pieces, largest 24px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,21,M8_nuts_2,109,62,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (62 pieces, largest 3px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,20258,1,20258,"x=2589,y=1883,w=173,h=159",True,VISIBLE,104,118,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,24811,1,24811,"x=2080,y=1471,w=180,h=182",True,VISIBLE,129,132,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,30763,54,30683,"x=2698,y=931,w=218,h=193",True,VISIBLE,122,143,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,31493,1,31493,"x=1450,y=962,w=191,h=213",True,VISIBLE,149,149,UNCERTAIN,inspectable
+dataset,BG_00_TestImage3.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,20102,1,20102,"x=1555,y=1931,w=157,h=160",True,VISIBLE,121,121,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,3107,1,3107,"x=1244,y=889,w=36,h=131",True,VISIBLE,31,71,PRESENT,inspectable
+dataset,BG_00_TestImage3.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,18,10,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (10 pieces, largest 4px < 243px): hidden/occluded in CAD view"
+dataset,BG_00_TestImage3.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage3.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage3.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset,BG_00_TestImage3.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,5565,1,5565,"x=2494,y=660,w=97,h=64",True,VISIBLE,44,75,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,1,Side cover 2,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,2,Side cover-1,543870,1,543870,"x=1038,y=622,w=877,h=698",True,VISIBLE,918,1562,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,3,Large_washer-2,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,4,Large_washer-3,40,19,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (19 pieces, largest 10px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,5,Large_washer-4,37,24,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (24 pieces, largest 5px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,6,Large_washer-5,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,7,Large_washer-1,58,29,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (29 pieces, largest 11px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,8,Small_Washer_2,1513,263,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (263 pieces, largest 30px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,9,Small_Washer_1,1000,265,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (265 pieces, largest 32px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,10,Nuts_M10_5,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,11,Nuts_M10_4,24,16,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (16 pieces, largest 3px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,12,Nuts_M10_3,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,13,Nuts_M10_2,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,14,Nuts_M10_1,60,26,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (26 pieces, largest 17px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,15,Bolts_M10_5,4292,138,4079,"x=548,y=1332,w=37,h=136",True,VISIBLE,58,105,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,16,Bolts_M10_4,1746,366,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (366 pieces, largest 16px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,17,Bolts_M10_3,787,98,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (98 pieces, largest 25px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,18,Bolts_M10_2,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,19,Bolts_M10_1,4752,7,4715,"x=505,y=413,w=41,h=147",True,VISIBLE,62,113,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,20,Nuts_M8_6,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,21,Nuts_M8_5,66,50,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (50 pieces, largest 10px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,22,Nuts_M8_4,122,58,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (58 pieces, largest 9px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,23,Nuts_M8_3,129,56,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (56 pieces, largest 40px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,24,Nuts_M8_2,2267,366,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (366 pieces, largest 26px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,25,Nuts_M8_1,30,6,0,,False,NOT_VISIBLE_IN_CAD_VIEW,,,NOT_INSPECTED,"Only scattered fragments (6 pieces, largest 5px < 150px): hidden/occluded in CAD view"
+dataset/TestCase2,BG_00.png,26,Bolts_M8_6,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,27,Bolts_M8_5,0,0,0,,False,NOT_IN_MASK,,,NOT_INSPECTED,Stencil value not present in mask
+dataset/TestCase2,BG_00.png,28,Bolts_M8_4,11937,7,11900,"x=1080,y=1167,w=116,h=135",True,VISIBLE,129,129,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,29,Bolts_M8_3,11617,7,11580,"x=1753,y=1164,w=119,h=131",True,VISIBLE,127,127,PRESENT,inspectable
+dataset/TestCase2,BG_00.png,30,Bolts_M8_2,12172,1,12172,"x=1073,y=651,w=120,h=136",True,VISIBLE,129,129,ABSENT,inspectable
+dataset/TestCase2,BG_00.png,31,Bolts_M8_1,12333,1,12333,"x=1766,y=658,w=123,h=134",True,VISIBLE,130,130,ABSENT,inspectable
+dataset/TestCase2,BG_00.png,32,Box,1683406,1,1683406,"x=535,y=288,w=1837,h=1324",True,VISIBLE,1994,3134,PRESENT,inspectable

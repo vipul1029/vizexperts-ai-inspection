@@ -1,0 +1,2 @@
+37 images checked, 5 inspections, 160 component rows
+All outputs consistent.

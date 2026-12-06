@@ -1,0 +1,17 @@
+
+=== Dataset main: 32 JSON entries, 14 visible components, 3 dataset notes
+  BG_00.png                  PASS   present=14 absent=0 uncertain=0 not_inspectable=18 reg=edge_refine(0.89) 20.0s
+  BG_00_TestImage.png        FAIL   present=12 absent=2 uncertain=0 not_inspectable=18 reg=edge_refine(0.87) 18.05s
+      ABSENT    #10 large_washer_1 (0.0987, geometry)
+      ABSENT    #24 hex nut style 1 gradeab_iso-7_BRep_1.021 (0.0645, geometry)
+  BG_00_TestImage2.png       PASS   present=14 absent=0 uncertain=0 not_inspectable=18 reg=edge_refine(0.88) 18.69s
+  BG_00_TestImage3.png       REVIEW present=13 absent=0 uncertain=1 not_inspectable=18 reg=edge_refine(0.89) 18.18s
+      UNCERTAIN #25 hex nut style 1 gradeab_iso-7_BRep_1.017 (0.2573, geometry vs appearance conflict)
+
+=== Dataset TestCase2: 32 JSON entries, 8 visible components, 4 dataset notes
+  BG_00.png                  FAIL   present= 6 absent=2 uncertain=0 not_inspectable=24 reg=edge_refine(0.95) 11.19s
+      ABSENT    #30 Bolts_M8_2 (0.0, geometry)
+      ABSENT    #31 Bolts_M8_1 (0.0, geometry)
+
+Visual-label comparison: {'agree': 63, 'uncertain': 1, 'missed_defect': 0, 'false_alarm': 0, 'unlabelled': 0}
+Reports: outputs/reports
