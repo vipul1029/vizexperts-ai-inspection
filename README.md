@@ -44,7 +44,8 @@ concentric outline than the bolt silhouette), not accepted as present:
 ## 1. Quick start (Windows 10/11, PowerShell or cmd)
 
 ```bat
-cd VizExperts_AI_Inspection
+git clone https://github.com/vipul1029/vizexperts-ai-inspection.git
+cd vizexperts-ai-inspection
 python -m venv venv
 venv\Scripts\activate
 python -m pip install --upgrade pip
@@ -192,7 +193,7 @@ Streamlit-magic rendering bug (a bare ternary printed a `DeltaGenerator` docstri
 ## 8. Project structure
 
 ```
-VizExperts_AI_Inspection/
+vizexperts-ai-inspection/
 ├── app.py                 Streamlit dashboard (layout only)
 ├── main.py                CLI: batch / single inspection, reports, validation summary
 ├── config/inspection_config.json   all thresholds and parameters
