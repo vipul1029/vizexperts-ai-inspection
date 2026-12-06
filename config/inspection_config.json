@@ -1,0 +1,118 @@
+{
+  "_comment": "Tunable parameters for the CAD-vs-real inspection pipeline. All pixel values refer to the WORKING resolution unless stated otherwise.",
+  "processing": {
+    "work_long_side": 2000,
+    "registration_long_side": 1000,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid": 8,
+    "denoise_sigma": 1.2
+  },
+  "mask": {
+    "min_component_area_frac": 2e-05,
+    "min_component_area_px": 150,
+    "secondary_fragment_ratio": 0.2,
+    "background_value": 0
+  },
+  "registration": {
+    "methods": [
+      "identity",
+      "sift_homography",
+      "orb_homography",
+      "ecc_affine",
+      "ecc_homography",
+      "edge_refine"
+    ],
+    "ratio_test": 0.75,
+    "ransac_reproj_threshold": 4.0,
+    "min_inliers": 25,
+    "ecc_iterations": 200,
+    "ecc_epsilon": 1e-06,
+    "edge_tolerance_px": 4,
+    "min_alignment_score": 0.45,
+    "max_corner_shift_frac": 0.35
+  },
+  "presence": {
+    "boundary_sample_step_px": 2,
+    "boundary_search_px": 4,
+    "gradient_threshold_quantile": 0.7,
+    "gradient_threshold_min": 6.0,
+    "normal_alignment_cos": 0.5,
+    "template_search_px": 6,
+    "weights": {
+      "boundary_support": 0.7,
+      "local_contrast": 0.15,
+      "structure_ncc": 0.15
+    },
+    "present_threshold": 0.5,
+    "absent_threshold": 0.3,
+    "min_inspectable_area_px": 120,
+    "ncc_full_credit": 0.4,
+    "peer": {
+      "enabled": true,
+      "cad_similarity_min": 0.85,
+      "area_ratio_max": 1.67,
+      "min_peers": 2,
+      "similarity_low": 0.85,
+      "similarity_high": 0.95,
+      "min_factor": 0.4,
+      "anchor_min_boundary_support": 0.85,
+      "peer_conflict_factor": 0.7
+    },
+    "contrast_min_ring_on_object": 0.5,
+    "rotation_search_deg": 30,
+    "rotation_search_step_deg": 5,
+    "min_boundary_support_for_present": 0.7,
+    "pose_search_max_size_frac": 0.15,
+    "nominal_scale_band": [
+      0.9,
+      0.95,
+      1.0,
+      1.05,
+      1.1
+    ],
+    "shift_search_px": 4,
+    "concentric_inner_scales": [
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "concentric_outer_scales": [
+      1.0,
+      1.05,
+      1.1,
+      1.15,
+      1.2
+    ],
+    "concentric_excess_start": 0.15,
+    "concentric_excess_full": 0.4,
+    "min_shape_factor_for_present": 0.9,
+    "min_observable_outline_points": 20,
+    "min_observable_outline_fraction": 0.15
+  },
+  "visualization": {
+    "present_color_bgr": [
+      60,
+      200,
+      60
+    ],
+    "absent_color_bgr": [
+      40,
+      40,
+      230
+    ],
+    "uncertain_color_bgr": [
+      0,
+      170,
+      255
+    ],
+    "not_inspectable_color_bgr": [
+      170,
+      170,
+      170
+    ],
+    "line_thickness": 3,
+    "panel_width": 900
+  }
+}
