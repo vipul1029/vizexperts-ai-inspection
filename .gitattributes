@@ -1,0 +1,16 @@
+# Normalise line endings so the repo is consistent across Windows/Linux.
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# Treat binary assets as binary (no diff/merge noise).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.pdf binary
+
+# NOTE on large files: dataset/Mask_00_00.bmp (~46 MB) and dataset/TestCase2/Mask_00_00.bmp
+# (~24 MB) are large but under GitHub's 100 MB hard limit, so they commit normally.
+# If you prefer lighter clones you can move them to Git LFS (not enabled here to avoid
+# changing clone behaviour without intent):
+#   git lfs install && git lfs track "dataset/**/Mask_*.bmp"

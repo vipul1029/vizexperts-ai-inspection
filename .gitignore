@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets / environment (never commit real secrets)
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Tool scratch space
+tools/_pdf_pages/
+
+# NOTE: dataset/ and outputs/ ARE tracked on purpose so the repo can be inspected
+# and demonstrated without regenerating them (outputs are produced by `python main.py`).

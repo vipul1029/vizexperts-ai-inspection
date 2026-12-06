@@ -1,0 +1,9 @@
+# Development / tooling dependencies (not needed to run the project itself).
+# Install with:  pip install -r requirements-dev.txt
+-r requirements.txt
+
+ruff>=0.5            # linting (unused imports, undefined names, style)
+
+# Optional tooling used by scripts in tools/:
+#   playwright       # tools/capture_dashboard.py  (also: python -m playwright install chromium)
+#   img2pdf          # tools/build_submission_pdf.py

@@ -1,0 +1,16 @@
+# Tooling configuration only. The project is run as plain scripts (python main.py,
+# streamlit run app.py) and does not need to be pip-installed; dependencies are in
+# requirements.txt / requirements-dev.txt.
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+# F = pyflakes (unused imports, undefined names), E9 = syntax errors.
+# The codebase intentionally uses dense, well-commented numeric code, so the full
+# pycodestyle set is not enforced.
+select = ["F", "E9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

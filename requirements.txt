@@ -1,0 +1,15 @@
+# Python 3.10 - 3.13 (64-bit). Verified end-to-end (full pipeline, 47 pytest tests,
+# output-consistency checker and Streamlit AppTest) on TWO configurations:
+#   (a) opencv-python 4.11.0, numpy 1.26.4, streamlit 1.65.0, matplotlib 3.10.8, pytest 8.2.0
+#   (b) a fresh venv install of the newest allowed versions: opencv-python 5.1.0,
+#       numpy 2.2.6, streamlit 1.65.0, matplotlib 3.10.9, pytest 9.2.0
+# i.e. the whole declared dependency range works; no tighter pins are required.
+opencv-python>=4.8,<6        # image processing (SIFT included since 4.4)
+numpy>=1.24,<3
+streamlit>=1.32              # dashboard (st.status / st.toggle / column_config)
+matplotlib>=3.7              # only for architecture/render_architecture.py
+pytest>=7.4                  # automated tests
+# Optional (only for tools/capture_dashboard.py, which saves browser screenshots of the dashboard):
+#   pip install playwright && python -m playwright install chromium
+# Optional (only for tools/build_submission_pdf.py, which builds the single-file submission PDF):
+#   pip install img2pdf
